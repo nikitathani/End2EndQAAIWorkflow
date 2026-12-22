@@ -78,7 +78,7 @@ The configured projects are Chromium, Firefox, and WebKit. Assertions for the tw
 | Non-empty cart rule | Probe by automation | Yes | Fails: checkout remains exposed when cart is empty. |
 | Clear cart after order | Yes | Yes | Verified after Finish. |
 | Browser Back / mobile viewport | Not separately explored | Yes | Combined automation test checks back navigation and field/action visibility at 390 × 844. |
-| Browser matrix | Partly explored | Yes | Final full-suite status pending. |
+| Browser matrix | Partly explored | Yes | Full suite executed in Chromium, Firefox, and WebKit; one WebKit cancellation failure remains. |
 
 ## Recommendations and workflow status
 
@@ -87,4 +87,4 @@ The configured projects are Chromium, Firefox, and WebKit. Assertions for the tw
 3. Investigate any WebKit cancellation failure if reproduced in the final run.
 4. Persist screenshots and traces as workspace artifacts in future runs.
 5. The local MCP config is excluded from delivery because it contained a hard-coded credential. The configuration now uses a masked VS Code input instead; revoke and replace the previously embedded token.
-6. Local Git commit `d55f6ae` was created on `main`. Push to the configured URL was attempted but GitHub returned “Repository not found.” The supplied `https://github.com/repos` URL leads to sign-in and is not a repository remote; a verified repository URL and access are still needed to complete push.
+6. The completed QA artifacts were pushed to `https://github.com/nikitathani/End2EndQAAIWorkflow.git` on branch `main` after GitHub authentication.
